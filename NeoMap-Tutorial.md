@@ -4,6 +4,8 @@ neomap is a simple tool, integrated into Neo4j Desktop application allowing to v
 
 # Installation
 
+Check instructions in [README](/stellasia/neomap/)
+
 # Add a layer
 
 ## Simple configuration
