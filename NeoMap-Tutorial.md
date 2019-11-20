@@ -20,7 +20,7 @@ Check instructions in [README](/stellasia/neomap/)
 - **Layer type**: whether to show markers or a heatmap
 - **Color**: shown only for "markers" layer. Select the colors to be used for markers.
 - **Radius**: shown only for "heatmap" layer. Select the radius for heatmap point.
-
+- **Max nodes**: maximum number of nodes that will be fetched and displayed. **WARNING** high number of nodes for marker layers are likely to overload your browser!
 
 ## Advanced configuration with Cypher
 
