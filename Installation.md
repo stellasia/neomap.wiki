@@ -1,0 +1,1 @@
+Check instructions in [README](/stellasia/neomap/)
